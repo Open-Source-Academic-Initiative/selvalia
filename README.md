@@ -4,7 +4,7 @@
 
 Selvalia es una simulación de estrategia por turnos sobre decisiones de capacidad en inteligencia artificial frente a crisis y dependencias externas. Usted dirige las capacidades de Selvalia, una república ficticia, durante tres rondas de crisis. En cada ronda elige medidas, decide sus alianzas y ve el efecto en el tablero. Al final proyecta una cuarta crisis y redacta una minuta con sus conclusiones.
 
-Es la simulación en vivo de la unidad 1.4 del Diplomado en IA aplicada a la investigación (CENAC Educación), producida por OpenSAI. **Todo el caso es ficticio:** países, normas, modelos y cifras son inventados y no contiene datos personales ni información reservada.
+Es la simulación en vivo, producida por OpenSAI. **Todo el caso es ficticio:** países, normas, modelos y cifras son inventados y no contiene datos personales ni información reservada.
 
 ## Cómo jugar
 

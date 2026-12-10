@@ -1,0 +1,16 @@
+Selvalia · simulación por turnos de la unidad 1.4 del eje 1
+Diplomado en IA aplicada a la investigación (CENAC Educación) · OpenSAI
+
+Versión web generada con Godot 4.7.2 (exportación «Web», un solo hilo) el 10-12-2026.
+Para jugar, abra index.html desde un servidor web (por ejemplo, GitHub Pages).
+Abrir index.html con doble clic no funciona: el navegador bloquea la carga desde file://.
+
+Caso ficticio. No contiene datos personales ni información reservada.
+
+Licencia del contenido: CC BY-NC-SA 4.0, con atribución a OpenSAI
+(https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es).
+Créditos de ilustraciones y sonido: pantalla «Créditos» del juego (Menú ☰ → Créditos).
+
+Tipografía de símbolos (☰ ▶ ▸ ▼ ▾ → ♪ ✓ ✕): DejaVu Sans, incluida en index.pck.
+Su licencia (Bitstream Vera, con cambios de DejaVu en dominio público) está en LICENCIA_DejaVu.txt.
+Motor: Godot Engine (licencia MIT), https://godotengine.org/license
